@@ -1,0 +1,21 @@
+import java.util.Scanner;
+
+public class CircleMain {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        System.out.print("Enter radius: ");
+        double r = sc.nextDouble();
+
+        Circle c = new Circle(r);
+
+        System.out.println("Area (constructor value): " + c.calculateArea());
+
+        System.out.print("Enter new radius: ");
+        double newR = sc.nextDouble();
+
+        c.setRadius(newR);
+
+        System.out.println("Area (after setter): " + c.calculateArea());
+    }
+}
